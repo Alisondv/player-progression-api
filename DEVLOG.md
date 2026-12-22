@@ -11,6 +11,6 @@
 - Next: - Next: write automated tests for calculate_level with pytest
 
 ## 2026-12-22
-- Done: added a tests folder with 4 pytest tests for calculate_level and added pytest to requirements.txt
+- Done: added a tests folder with 4 pytest tests for calculate_level and added pytest to requirements.txt; Added route tests with TestClient and the add_experience rule, which rejects zero or negative values
 - Broke: first wrote a single test with 4 asserts; pytest stops at the first failing assert, so I split it into one test per case. Removed the +1 on purpose to see the failure report, then restored it. Also fixed a test name copied from another case (99 instead of 250)
-- Next: add a rule for gaining experience points
+- Next: store players in a SQLite database
