@@ -15,5 +15,3 @@ def test_100_xp_returns_level_2():
 
 def test_250_xp_returns_level_3():
     assert calculate_level(250) == 3
-
-
