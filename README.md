@@ -28,7 +28,7 @@ A game needs to keep each player's progress on a server, not inside the game its
 python -m venv .venv
 .venv\Scripts\activate
 python -m pip install -r requirements.txt
-python -m fastapi dev main.py
+python -m fastapi dev app/main.py
 ```
 
 Then open http://127.0.0.1:8000/docs.

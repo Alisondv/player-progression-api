@@ -1,6 +1,6 @@
 import pytest
 
-from game_rules import add_experience, calculate_level
+from app.game_rules import add_experience, calculate_level
 
 
 def test_0_xp_returns_level_1():
